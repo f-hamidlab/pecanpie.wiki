@@ -9,3 +9,5 @@ Note that some cells are broken or with disconnected parts. <br>
 `binary_opening` from the package `skimage.morphology` is used to remove the long and thin parts of the cells, presumably the axons or dendrites. Here is the image after binary opening: <br>
 ![binary closing and opening](https://github.com/f-hamidlab/suite2ptools/assets/136696432/c5c903f8-5152-467b-8210-1c83764c791b)
 
+`measure.find_contours` from the package `skimage` is used to obtained the contours of the cells:<br>
+![Contours of selected cells](https://github.com/f-hamidlab/suite2ptools/assets/136696432/934244f1-7071-41e2-b704-1fcf7bf3b2af)

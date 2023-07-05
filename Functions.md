@@ -54,3 +54,23 @@
     - RETURNS:
         - data
             ndarray (ROIs x timepoints), delta F over F
+
+# class Timer
+## Functions
+- self.__init__()
+    - Initializes timer with current time
+    - INPUTS: None
+    - OUTPUTS: None
+    - RETURNS: None
+
+- self.tic()
+    - Starts a new timer with current time
+    - INPUTS: None
+    - OUTPUTS: None
+    - RETURNS: None
+    
+- self.toc()
+    - Ends the timer and prints elapsed time. Restart timer.
+    - INPUTS: None
+    - OUTPUTS: None
+    - RETURNS: None

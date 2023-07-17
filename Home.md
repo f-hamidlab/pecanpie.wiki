@@ -6,6 +6,8 @@ For a instructions on how to get started with this toolbox, please refer to [01.
 
 For a demonstration of the plotting functions, please refer to [02. Plottings](https://github.com/f-hamidlab/suite2ptools/wiki/02.-Plottings)
 
+[03. Changing selection of ROI](https://github.com/f-hamidlab/suite2ptools/wiki/03.-Changing--selection-of-ROI) describes two ways that you can use to change your set of cells for processing and plotting.
+
 For parameters used in the toolbox and the variables it produces, please refer to [1. Variables](https://github.com/f-hamidlab/suite2ptools/wiki/1.-Variables)<br>
 
 For functions of the toolbox, please refer to [2. Functions](https://github.com/f-hamidlab/suite2ptools/wiki/2.-Functions)<br>

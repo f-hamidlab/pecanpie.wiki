@@ -1,8 +1,6 @@
-Welcome to the suite2ptools wiki!<br>
+Welcome to the PecanPie wiki!<br> This toolbox process outputs of [suite2p pipeline](https://suite2p.readthedocs.io/en/latest/index.html) for easier visualization and analysis of user-selected set of cells.<br>
 
 For how to install the toolbox, please refer to [here](https://github.com/f-hamidlab/suite2ptools/wiki/00.-Installing-the-toolbox)
-
-This toolbox process outputs of [suite2p pipeline](https://suite2p.readthedocs.io/en/latest/index.html) for easier visualization and analysis of user-selected set of cells.<br>
 
 For a instructions on how to get started with this toolbox, please refer to [here](https://github.com/f-hamidlab/suite2ptools/wiki/01.-Getting-Started)<br>
 

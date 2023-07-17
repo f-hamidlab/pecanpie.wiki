@@ -4,7 +4,7 @@ For how to install the toolbox, please refer to [00. Installing the toolbox](htt
 
 For a instructions on how to get started with this toolbox, please refer to [01. Getting Started](https://github.com/f-hamidlab/suite2ptools/wiki/01.-Getting-Started)<br>
 
-For a demonstration of the plotting functions, please refer to [02. Plottings]()
+For a demonstration of the plotting functions, please refer to [02. Plottings](https://github.com/f-hamidlab/suite2ptools/wiki/02.-Plottings)
 
 For parameters used in the toolbox and the variables it produces, please refer to [1. Variables](https://github.com/f-hamidlab/suite2ptools/wiki/1.-Variables)<br>
 
